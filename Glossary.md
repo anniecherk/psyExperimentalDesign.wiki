@@ -1,4 +1,3 @@
-## Glossary:
 
 ### Terms related to granularity of the experiment
 
@@ -20,9 +19,9 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Factor of interest** : A variable that will later be analyzed, ie in the Strupe test "word color" is likely a factor of interest.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Confounding variable** : A variable that will not be used for analysis, but needs to be controlled. An example is if the subject is asked to push one button for "response A" and another button for "response B", "which button is the correct answer" is a confounding variable. The transitions of which button holds the correct answer is another confounding variable- if the correct answer is always the same button, this might bias the subject's response time.
+&nbsp;&nbsp;&nbsp;&nbsp;**Confounding factor** : A variable that will not be used for analysis, but needs to be controlled. An example is if the subject is asked to push one button for "response A" and another button for "response B", "which button is the correct answer" is a confounding variable. The transitions of which button holds the correct answer is another confounding variable- if the correct answer is always the same button, this might bias the subject's response time.
 
-&nbsp;&nbsp;&nbsp;&nbsp; When it isn't possible to balance *all* factors, balance the factors of interest first. 
+&nbsp;&nbsp;&nbsp;&nbsp;**Misc factor** : Wasn't sure what to call these, but sometimes there are also factors that should be pseudo-random, but it isn't important to the experiment that they are balanced. An example is the specific colors in the Strupe test: if you rerun the Strupe test with different distributions of colors you expect to see the same results, so which specific colors you use shouldn't bias the results. 
 
 **Level** : A level is a possible value of a factor. For instance, in the Strupe test the levels might be "red" and "blue". Levels can also be continuous, for instance, a factor could be the speed of some object moving across a screen, and the levels could be rates between 0 and 1.
 
