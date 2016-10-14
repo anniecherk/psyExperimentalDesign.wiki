@@ -12,7 +12,7 @@
 **Subject-level** : The entire sequence of trials shown to a single subject. Subject-level factors may describe factors of an entire experiment and are typically considered when factor manipulations within-subject are not possible.
 
 ___
-### Terms related to analysis of the experiment
+### Terms related to analysis & design of the experiment
 
 **Factor** : A factor is an (independent) variable that can be manipulated through the experimenter. For instance in the Stroop paradigm, two factors are the ink color of a color word and the text of the color word. 
 
