@@ -14,14 +14,15 @@
 ___
 ### Terms related to analysis of the experiment
 
-**Factor** : A factor is a variable that specifies the experiment. For instance in the Stroop paradigm, two factors are the ink color of a color word and the text of the color word. 
+**Factor** : A factor is an (independent) variable that can be manipulated through the experimenter. For instance in the Stroop paradigm, two factors are the ink color of a color word and the text of the color word. 
 
+&nbsp;&nbsp;&nbsp;&nbsp;**Factor of Interest** : A variable that will later be analyzed, i.e. in the Stroop paradigm, one may only be interested in the effect of the ink color of a stimulus. Defining factors of interest is necessary to evaluate the experiment design with respect to the required amount of data points per cells (see below) that is subject to statistical analysis. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Factor of Interest / Independent Variable** : A variable that will later be analyzed, ie in the Strupe test "word color" is likely a factor of interest.
+&nbsp;&nbsp;&nbsp;&nbsp;**Balanced Factor** : A factor is considered to be balanced with respect to another factor, if the levels of the two factors are fully crossed.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Confounding Variable** : A variable that will not be used for analysis, but needs to be controlled. An example is if the subject is asked to push one button for "response A" and another button for "response B", "which button is the correct answer" is a confounding variable. The transitions of which button holds the correct answer is another confounding variable- if the correct answer is always the same button, this might bias the subject's response time.
+&nbsp;&nbsp;&nbsp;&nbsp;**Pseudo-Randomized Factors** : A factor is pseudo-randomized if it is randomly distributed across the sequence but each factor level occurs equally often.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Randomized factor** : Wasn't sure what to call these, but sometimes there are also factors that should be pseudo-random, but it isn't important to the experiment that they are balanced. An example is the specific colors in the Strupe test: if you rerun the Strupe test with different distributions of colors you expect to see the same results, so which specific colors you use shouldn't bias the results. 
+&nbsp;&nbsp;&nbsp;&nbsp;**Randomized Factors** : A factor is randomized if it is randomly distributed across the sequence. Different factor levels may not occur equally often.
 
 **Level** : A level is a possible value of a factor (variable). For instance, in the Stroop test the levels of the word factor might be the words "red" and "blue". Levels can also be continuous, for instance, a factor could be the speed of some object moving across a screen, and the levels could be rates between 0 and 1.
 
